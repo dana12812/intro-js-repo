@@ -17,3 +17,18 @@ console.log(cohort);
 
 console.log(typeof null);
 // Prints: object 
+
+let username = `friend`;
+
+// let greeting = `Hello,`;
+
+
+let greeting = `Hello, ${username}`
+
+console.log(greeting);
+
+let longString = `Hello, and welcome to the application!
+Get started by logging in below!
+We're happy to have you.`;
+
+console.log(longString);
