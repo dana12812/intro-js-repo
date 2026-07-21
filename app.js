@@ -32,3 +32,5 @@ Get started by logging in below!
 We're happy to have you.`;
 
 console.log(longString);
+
+console.log(typeof"1"+1);
