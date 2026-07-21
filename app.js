@@ -6,3 +6,4 @@ x = 100; // no problem
 const z = 25;
 z = 100; // Uncaught TypeError: Assignment to constant variable
 // nbbnbnbnbnbn
+// mnmnnmnmmnnmnmnmnmmnnmnm
